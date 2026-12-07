@@ -170,4 +170,6 @@ Important functions used:
 9.sns.set() – Sets the overall appearance and style of the graphs.
 
 # Result:
- Include your result here
+ The three datasets were successfully processed using Binary, One-Hot and Ordinal Encoding techniques, along with Square Root, Log and Reflection-based transformations.
+
+The original and transformed distributions were compared using histograms and skewness analysis to evaluate the effectiveness of the selected methods.
